@@ -1,0 +1,17 @@
+{
+  "short_name": "Money",
+  "name": "Money Tracker",
+  "description": "Track budgets, savings targets, pools, and spendings.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#111111",
+  "background_color": "#f9f9f9"
+}
